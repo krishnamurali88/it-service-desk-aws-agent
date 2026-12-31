@@ -1,0 +1,9 @@
+# Python dependencies for the IT Service Desk agent project.
+# Install with uv:  uv pip install -r requirements.txt
+
+# AWS SDK. Used by lambdas/create_ticket (already included in the Lambda
+# runtime, so it only needs installing locally for development and testing).
+boto3>=1.35
+
+# Chat UI (ui/app.py). Run with: streamlit run ui/app.py
+streamlit>=1.40
